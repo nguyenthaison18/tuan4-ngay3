@@ -1,10 +1,23 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>$Title$</title>
+    <meta charset="UTF-8">
+    <title>Title</title>
 </head>
 <body>
-$END$
+<script>
+    let count = 0;
+    let n = 7;
+    let sum = 0;
+
+    while (count < 30) {
+        sum += n;
+        n += 7;
+        count++;
+    }
+
+    document.write("Tổng 30 số chia hết cho 7 đầu tiên là: " + sum);
+
+</script>
 </body>
 </html>

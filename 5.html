@@ -1,10 +1,24 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="vi">
 <head>
-  <meta charset="UTF-8">
-  <title>$Title$</title>
+    <meta charset="UTF-8">
+    <title></title>
+    <style>
+    </style>
 </head>
 <body>
-$END$
+<script>
+    let a = 1;
+    let b = 1;
+
+    document.write(a + " " + b + " ");
+
+    for (let i = 3; i < 20; i++) {
+        let c = a + b;
+        document.write(c + " ");
+        a = b;
+        b = c;
+    }
+</script>
 </body>
 </html>

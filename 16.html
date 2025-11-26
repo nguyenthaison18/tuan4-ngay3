@@ -1,10 +1,28 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="vi">
 <head>
-  <meta charset="UTF-8">
-  <title>$Title$</title>
+    <meta charset="UTF-8">
+    <title>Trái tim sao</title>
 </head>
 <body>
-$END$
+<pre id="heart" style="font-family: monospace; font-size: 14px;"></pre>
+
+<script>
+    let size = 10;
+    let heart = "";
+    for (let i = size / 2; i <= size; i += 2) {
+        heart += " ".repeat((size - i) / 2);
+        heart += "*".repeat(i);
+        heart += " ".repeat(size - i);
+        heart += "*".repeat(i);
+        heart += "\n";
+    }
+    for (let i = size; i >= 0; i--) {
+        heart += " ".repeat(size - i);
+        heart += "*".repeat(i * 2);
+        heart += "\n";
+    }
+    document.getElementById("heart").textContent = heart;
+</script>
 </body>
 </html>

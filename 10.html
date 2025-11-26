@@ -1,10 +1,60 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="vi">
 <head>
-  <meta charset="UTF-8">
-  <title>$Title$</title>
+    <meta charset="UTF-8">
+    <title>Game đoán số</title>
+    <style>
+        body {
+            text-align: center;
+            margin-top: 100px;
+            font-family: Arial;
+        }
+        button {
+            padding: 12px 25px;
+            font-size: 18px;
+            cursor: pointer;
+            border-radius: 8px;
+        }
+    </style>
 </head>
 <body>
-$END$
+
+<h2>Game đoán số nâng cấp</h2>
+<button onclick="playGame()">Chơi</button>
+
+<script>
+    function playGame() {
+
+        let max = parseInt(prompt("Bạn muốn đoán số từ 1 đến bao nhiêu?"));
+        if (isNaN(max) || max < 1) {
+            alert("Giá trị không hợp lệ! Vui lòng bấm chơi lại.");
+            return;
+        }
+
+        let randomNumber = Math.floor(Math.random() * max) + 1;
+
+        let guess;
+        while (true) {
+            guess = parseInt(prompt("Hãy đoán số (1 - " + max + "):"));
+
+            if (isNaN(guess)) {
+                alert("Bạn phải nhập số!");
+                continue;
+            }
+
+            if (guess === randomNumber) {
+                alert("🎉 Bạn đoán đúng rồi! Chúc mừng!");
+                break;
+            }
+            else if (guess > randomNumber) {
+                alert("Số bạn đoán LỚN hơn! Thử lại...");
+            }
+            else {
+                alert("Số bạn đoán NHỎ hơn! Thử lại...");
+            }
+        }
+    }
+</script>
+
 </body>
 </html>

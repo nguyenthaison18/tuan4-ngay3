@@ -1,10 +1,20 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>$Title$</title>
+    <meta charset="UTF-8">
+    <title>Title</title>
 </head>
 <body>
-$END$
+<script>
+    let n = parseInt(prompt("Nhập số nguyên dương: "));
+    let giaithua = 1;
+
+    for (let i = 1; i <= n; i++) {
+        giaithua *= i;
+    }
+
+    document.write(n + "! = " + giaithua);
+
+</script>
 </body>
 </html>

@@ -1,10 +1,20 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>$Title$</title>
+    <meta charset="UTF-8">
+    <title>Title</title>
 </head>
 <body>
-$END$
+<script>
+    let tien = parseFloat(prompt("Nhập số tiền ban đầu (VND): "));
+    let thang = parseInt(prompt("Nhập số tháng gửi: "));
+    let laisuat = parseFloat(prompt("Nhập lãi suất hàng tháng (%): "));
+
+    laisuat = laisuat / 100;
+
+    let tong = tien * Math.pow((1 + laisuat), thang);
+
+    document.write("Số tiền cuối kỳ là: " + tong.toLocaleString("vi-VN") + " VND");
+</script>
 </body>
 </html>
